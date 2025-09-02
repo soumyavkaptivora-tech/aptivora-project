@@ -5,7 +5,7 @@ This project demonstrates **OOP concepts, functions, SQL integration, error hand
 
 ---
 
-##Features
+******#Features
 
 - **Role-Based Authentication**
   - **Admin** → Manage products, suppliers, reports.
